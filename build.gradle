@@ -18,7 +18,7 @@ dependencies {
 
 repositories {
     mavenCentral()
-    xp.enonicRepo('dev')
+    xp.enonicRepo()
 }
 
 xp {
